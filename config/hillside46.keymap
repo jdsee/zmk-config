@@ -79,18 +79,28 @@
          * timeout instead, against "kl"/"lk" rolls.
          */
 
-        uml_l {
+        ralt_l {
             bindings = <&kp RALT>;
             key-positions = <14 15>;
             timeout-ms = <35>;
             layers = <0>;
         };
 
-        uml_r {
+        ralt_r {
             bindings = <&kp RALT>;
             key-positions = <20 21>;
             timeout-ms = <35>;
             layers = <0>;
+        };
+
+        ralt_shift_l {
+            bindings = <&kp LS(RALT)>;
+            key-positions = <14 15 16>;
+        };
+
+        ralt_shift_r {
+            bindings = <&kp LS(RALT)>;
+            key-positions = <19 20 21>;
         };
     };
 
