@@ -76,11 +76,6 @@
             bindings = <&kp LS(RALT)>;
             key-positions = <19 20 21>;
         };
-
-        out_tog {
-            bindings = <&out OUT_TOG>;
-            key-positions = <2 3 4>;
-        };
     };
 
     keymap {
