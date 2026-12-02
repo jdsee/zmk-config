@@ -20,12 +20,6 @@
         board = "nice_nano@2//zmk";
 
         zephyrDepsHash = "sha256-F03oJNHWmHlpFc1JHyvqX02WL+Pg6ZcNWpCaiDfJANA=";
-
-        meta = {
-          description = "ZMK firmware";
-          license = nixpkgs.lib.licenses.mit;
-          platforms = nixpkgs.lib.platforms.all;
-        };
       };
     in rec {
       default = firmware;
@@ -41,7 +35,6 @@
       });
 
       flash = zmk-nix.packages.${system}.flash.override { inherit firmware; };
-      update = zmk-nix.packages.${system}.update;
     });
 
     devShells = forAllSystems (system: {

@@ -43,6 +43,3 @@ _copy part file:
   diskutil unmount force /Volumes/NICENANO >/dev/null 2>&1 || true
   while [ -d /Volumes/NICENANO ]; do sleep 1; done
   echo "Flashed {{part}}."
-
-s:
-  gh run view $(gh run list --limit 1 --json databaseId -q '.[0].databaseId')
