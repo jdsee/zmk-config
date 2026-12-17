@@ -101,8 +101,8 @@
 
         sym_nav {
             bindings = <
-&kp TILDE  &kp EXCL   &kp AT    &kp HASH  &kp DOLLAR  &kp PERCENT                                          &kp CARET  &kp AMPS   &kp ASTRK  &kp LPAR    &kp RPAR   &kp PLUS
-&kp LCTRL  &kp GRAVE  &kp LPAR  &kp LBKT  &kp LBRC    &kp EQUAL                                            &kp LEFT   &kp DOWN   &kp UP     &kp RIGHT   &kp GRAVE  &kp RCTRL
+&kp TILDE  &kp EXCL   &kp AT    &kp HASH  &kp DOLLAR  &kp PERCENT                                          &kp CARET  &kp AMPS   &kp ASTRK  &kp GRAVE   &kp PLUS   &kp EQUAL
+&kp LCTRL  &kp GRAVE  &kp LPAR  &kp LBKT  &kp LBRC    &kp EQUAL                                            &kp LEFT   &kp DOWN   &kp UP     &kp RIGHT   &kp COLON  &kp PIPE
 &trans     &kp BSLH   &kp RPAR  &kp RBKT  &kp RBRC    &kp PIPE     &trans                   &trans         &kp PIPE   &kp LBKT   &kp RBKT   &kp RA(N5)  &kp BSLH   &trans
                                           &trans      &trans       &trans  &mo 5    &trans  &kp RIGHT_ALT  &trans     &kp K_APP
             >;
@@ -110,8 +110,8 @@
 
         sym {
             bindings = <
-&kp TILDE  &kp EXCL   &kp AT    &kp HASH  &kp DOLLAR  &kp PERCENT                                          &kp CARET  &kp AMPS   &kp ASTRK  &kp LPAR    &kp RPAR   &kp PLUS
-&kp LCTRL  &kp GRAVE  &kp LPAR  &kp LBKT  &kp LBRC    &kp EQUAL                                            &kp PIPE   &kp LPAR   &kp RPAR   &kp K_APP   &kp GRAVE  &kp RCTRL
+&kp TILDE  &kp EXCL   &kp AT    &kp HASH  &kp DOLLAR  &kp PERCENT                                          &kp CARET  &kp AMPS   &kp ASTRK  &kp GRAVE   &kp PLUS   &kp EQUAL
+&kp LCTRL  &kp GRAVE  &kp LPAR  &kp LBKT  &kp LBRC    &kp EQUAL                                            &kp PIPE   &kp LPAR   &kp RPAR   &kp K_APP   &kp COLON  &kp PIPE
 &trans     &kp BSLH   &kp RPAR  &kp RBKT  &kp RBRC    &kp PIPE     &trans                   &trans         &kp EQUAL  &kp LBKT   &kp RBKT   &kp RA(N5)  &kp BSLH   &trans
                                           &trans      &trans       &trans  &mo 5    &trans  &kp RIGHT_ALT  &trans     &kp K_APP
             >;
