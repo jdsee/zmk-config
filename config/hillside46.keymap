@@ -101,10 +101,10 @@
 
         sym_nav {
             bindings = <
-&kp TILDE  &kp EXCL   &kp AT    &kp HASH  &kp DOLLAR  &kp PERCENT                                          &kp CARET  &kp AMPS   &kp ASTRK  &kp GRAVE   &kp PLUS   &kp EQUAL
-&kp LCTRL  &kp GRAVE  &kp LPAR  &kp LBKT  &kp LBRC    &kp EQUAL                                            &kp LEFT   &kp DOWN   &kp UP     &kp RIGHT   &kp COLON  &kp PIPE
-&trans     &kp BSLH   &kp RPAR  &kp RBKT  &kp RBRC    &kp PIPE     &trans                   &trans         &kp PIPE   &kp LBKT   &kp RBKT   &kp RA(N5)  &kp BSLH   &trans
-                                          &trans      &trans       &trans  &mo 5    &trans  &kp RIGHT_ALT  &trans     &kp K_APP
+&kp TILDE  &kp EXCL   &kp AT      &kp LBRC  &kp RBRC  &kp PERCENT                                          &kp CARET  &kp AMPS   &kp ASTRK  &kp GRAVE  &kp EQUAL  &kp PLUS
+&kp LCTRL  &kp GRAVE  &kp HASH    &kp LPAR  &kp RPAR  &kp DOLLAR                                           &kp LEFT   &kp DOWN   &kp UP     &kp RIGHT  &kp COLON  &kp PIPE
+&trans     &kp BSLH   &kp RA(N5)  &kp LBKT  &kp RBKT  &kp K_APP    &trans                   &trans         &kp HOME   &kp PG_DN  &kp PG_UP  &kp END    &kp SLASH  &trans
+                                            &trans    &trans       &trans  &mo 5    &trans  &kp RIGHT_ALT  &trans     &trans
             >;
         };
 
